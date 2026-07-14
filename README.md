@@ -23,9 +23,9 @@ automated Datasmith content pipelines to UMG interfaces, VR walkthroughs and in-
 | 3ds Max → Datasmith exporter | Python (pymxs, PySide) | GUI + headless render-farm mode |
 | [Prismix](https://prismix.dev) — AI hub | Astro, TS, Cloudflare | Status of 77 AI services, news ranker, MCP directory — solo, shipped |
 
-> Most production Unreal work lives in private repos (NDA). Architecture-level case studies and a video portfolio
-> are available on request — see contacts below.
+> Most production Unreal work lives in private repos (NDA). Architecture-level case studies, demos and a video
+> portfolio: **[portfolio.okhrimenko.work](https://portfolio.okhrimenko.work)**
 
 ## Contact
 
-📧 ohrimenkomax2@gmail.com · [LinkedIn](https://www.linkedin.com/in/max-okhrimenko-30b5a219b) · [prismix.dev](https://prismix.dev)
+🌐 [portfolio.okhrimenko.work](https://portfolio.okhrimenko.work) · 📧 ohrimenkomax2@gmail.com · [LinkedIn](https://www.linkedin.com/in/max-okhrimenko-30b5a219b) · [prismix.dev](https://prismix.dev)
